@@ -1,20 +1,28 @@
 {
   "format": 1,
-  "version": "1.0.3",
-  "file": "Factostock_1.0.3_x64_en-US.msi",
-  "url": "https://github.com/Med-Foud/factostock-updates/releases/download/v1.0.3/Factostock_1.0.3_x64_en-US.msi",
-  "size": 41329729,
-  "sha256": "1d01e606643aa260697bb561212d68b426cf70f7e0b7ff7fffe4a26b98f0bd82",
+  "version": "1.0.4",
+  "file": "Factostock_1.0.4_x64_en-US.msi",
+  "url": "https://github.com/Med-Foud/factostock-updates/releases/download/v1.0.4/Factostock_1.0.4_x64_en-US.msi",
+  "size": 41346265,
+  "sha256": "b565b2fe3ed6aadb63995b54b5906a7586bbf54a6f81668ab2c2d7bdd3229b14",
   "mandatory": false,
   "urgent": false,
   "notes": {
     "ar": [
-      "نسخةٌ لتجربة التحديث التلقائي — لا تغيير في العمل اليومي."
+      "«أثمنة الزبناء» في كل منتج: كل الزبناء وثمن كلٍّ منهم في نافذة واحدة.",
+      "إذا تجاوز الزبون «سقف الائتمان» تنبّهك الفاتورة بالأرقام، ولا تمنعك من التصديق.",
+      "السنة الجديدة تُفتح وحدها في أول يناير، والسابقة تبقى مفتوحة حتى يُقفلها المدير.",
+      "أجل الفاتورة يتبع تاريخها، والمبلغ المقترَح عند تسجيل الأداء هو المتبقي الآن دائماً.",
+      "القوائم أوضح على الشاشات الصغيرة، والرجوع من فاتورةٍ يعيدك إلى مكانك في القائمة."
     ],
     "fr": [
-      "Version de test de la mise à jour automatique — rien ne change dans le travail quotidien."
+      "« Prix par client » sur chaque produit : tous les clients et le prix de chacun dans une seule fenêtre.",
+      "Si un client dépasse son « Plafond de crédit », la facture vous avertit avec les montants, sans bloquer la validation.",
+      "Le nouvel exercice s’ouvre tout seul le 1er janvier ; le précédent reste ouvert jusqu’à ce que le gérant le clôture.",
+      "L’échéance suit la date de la facture, et le montant proposé pour un règlement est toujours le reste actuel.",
+      "Listes plus lisibles sur les petits écrans ; en revenant d’une facture, vous retrouvez votre place dans la liste."
     ]
   },
-  "publishedAt": "2026-12-21T13:28:00.461Z",
-  "signature": "GjJOBo1x7UbJTybR00NeCyVNbhz1Z6D+fIUXWFzh/NVZZD0EGy8EVSXWKgTjlbxuYTEgXwRG9wDuNG8cWiOiAA=="
+  "publishedAt": "2026-12-23T22:40:37.076Z",
+  "signature": "z87mav2Qc3OpFIqRxubeHrOx+RQl+HdsyGDLnRzd7LEXe7lQUqDuWgE5b6nSp+LquJtmONM1KsgOCsoExk4UdQ=="
 }
